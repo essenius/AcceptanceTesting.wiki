@@ -196,6 +196,6 @@ Table 2 All Pairs Input Domain Coverage with Boundary Values
 |Reverse-Speeding|-100|Green|Violation|
 |Forward-Not Speeding|1|Green|No violation|
 
-Add to this set the negative cases from Table 6 in [Domain Coverage Guidance](domain-coverage) (speed -101 km/h and 251 km/h) and traffic light state Blue, and we are all set.
+Add to this set the negative cases from Table 6 in [Domain Coverage](3-Domain-Coverage) (speed -101 km/h and 251 km/h) and traffic light state Blue, and we are all set.
 
 While this already shows benefits in terms of the potential for defect identification with a limited set of test cases, the benefit would become very clear if you have more than two input variables, as applying All Pairs will result in substantially less required test cases compared to full coverage.
