@@ -133,7 +133,7 @@ OSX           Opera             Windows        Lighttpd
 Windows       Safari            Linux          Lighttpd
 Linux         Chrome            Windows        Lighttpd
 Windows       Opera             Windows        IIS
-Windows       Internet Explorer  Windows        IIS
+Windows       Internet Explorer Windows        IIS
 Linux         Opera             Linux          Apache
 OSX           Safari            Windows        Apache
 OSX           Chrome            Windows        IIS
@@ -141,9 +141,9 @@ Linux         Safari            Windows        IIS
 OSX           Firefox           Linux          Lighttpd
 Windows       Firefox           Windows        Apache
 Windows       Chrome            Linux          Apache
-Windows       Internet Explorer  Linux          Lighttpd
+Windows       Internet Explorer Linux          Lighttpd
 Linux         Firefox           Windows        IIS
-Windows       Internet Explorer  Linux          Apache
+Windows       Internet Explorer Linux          Apache
 ```
 Also, PICT allows you to create all-triplets:
 ```
