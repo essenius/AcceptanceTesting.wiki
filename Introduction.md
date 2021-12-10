@@ -80,4 +80,4 @@ If you do decide to invest in test automation at the UI level, then it makes sen
 
 FitNesse is a very useful tool to support automated UI testing. The trick to reduce maintainability concerns is to create standard fixtures that provides building blocks, hiding the complexity of simulating a user. That way, you can have FitNesse manage the scenarios with all the good features that FitNesse provides. This allows testers to focus on creating scenarios that are most likely to reveal defects, while they don’t have to be concerned about the low-level interaction with the browser. Similarly, a fixture can be created to hide the complexity of driving thick client applications.
 
-[Acceptance Testing Wiki](..)
+[Acceptance Testing Wiki](.)
