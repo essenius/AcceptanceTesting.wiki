@@ -4,7 +4,7 @@ This site is about functional test automation in the .Net environment with the F
 
 FitNesse is a great tool to enable automated acceptance testing. Despite that it has been around for a very long time, I have not found many other tools that match its capabilities. But I also saw that many people have difficulty in understanding how to use it, and as a consequence are turning to less able tools, or are using the tool in a sub-optimal way. While the [FitNesse wiki](http://fitnesse.org) is a valuable resource, further documentation on FitNesse is quite scattered. 
 
-That is why I started this collection of repos - I wanted to show with relatively simple examples how FitNesse can be used in acceptance test driven development as it was supposed to be used. And I created this tutorial because I would have liked it if it existed when I started working with FitNesse. I put in quite a few things that I found out over the years by trial, error and a lot of searching. I hope with this I can give others a head start.
+That is why I started this collection of repos - because I would have liked it if it existed when I started working with FitNesse. I put in quite a few things that I found out over the years by trial, error and a lot of searching. I hope with this I can give others a head start.  
 
 [Introduction - Functional Test Automation - What, Why, How?](Introduction)
 
