@@ -4,4 +4,4 @@ This site is about functional test automation in the .Net environment with the F
 
 [Introduction - Functional Test Automation - What, Why, How?](Introduction)
 
-[The Fibonacci test](https://github.com/essenius/FitNesseFitSharpFibonacciDemo/wiki)
+[The Fibonacci test](../../FitNesseFitSharpFibonacciDemo/wiki)
