@@ -15,6 +15,8 @@ This wiki contains some theoretical concepts around (acceptance) testing. The wi
 
 [Domain Coverage](https://github.com/essenius/AcceptanceTesting/wiki/3-Domain-Coverage)
 
+[All Pairs Testing](https://github.com/essenius/AcceptanceTesting/wiki/4-All-Pairs-Testing)
+
 ## Putting it in Practice
 [The Fibonacci test](../../FitNesseFitSharpFibonacciDemo/wiki)
 
