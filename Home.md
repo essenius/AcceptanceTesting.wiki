@@ -9,15 +9,17 @@ That is why I started this collection of repos - because I would have liked it i
 This wiki contains some theoretical concepts around (acceptance) testing. The wikis of all the fixture repos contain more details on how to use FitNesse with FitSharp and the various fixtures. 
 
 ## Testing Theory
-[Introduction - Functional Test Automation - What, Why, How?](Introduction)
+[Introduction - Functional Test Automation - What, Why, How?](1-Introduction)
 
-[Designing Tests And Test Automation Strategies](https://github.com/essenius/AcceptanceTesting/wiki/2-Designing-Tests-And-Test-Automation-Strategies)
+[Designing Tests And Test Automation Strategies](2-Designing-Tests-And-Test-Automation-Strategies)
 
-[Domain Coverage](https://github.com/essenius/AcceptanceTesting/wiki/3-Domain-Coverage)
+[Domain Coverage](3-Domain-Coverage)
 
-[All Pairs Testing](https://github.com/essenius/AcceptanceTesting/wiki/4-All-Pairs-Testing)
+[All Pairs Testing](4-All-Pairs-Testing)
 
-[Use Case Coverage](https://github.com/essenius/AcceptanceTesting/wiki/5-Use-Case-Coverage)
+[Use Case Coverage](5-Use-Case-Coverage)
+
+[BDD example](6-BDD-Example)
 
 ## Putting it in Practice
 [The Fibonacci test](../../FitNesseFitSharpFibonacciDemo/wiki)
