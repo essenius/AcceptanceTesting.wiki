@@ -17,6 +17,8 @@ This wiki contains some theoretical concepts around (acceptance) testing. The wi
 
 [All Pairs Testing](https://github.com/essenius/AcceptanceTesting/wiki/4-All-Pairs-Testing)
 
+[Use Case Coverage](https://github.com/essenius/AcceptanceTesting/wiki/5-Use-Case-Coverage)
+
 ## Putting it in Practice
 [The Fibonacci test](../../FitNesseFitSharpFibonacciDemo/wiki)
 
