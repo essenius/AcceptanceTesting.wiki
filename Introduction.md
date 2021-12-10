@@ -1,4 +1,4 @@
-# Introduction - Functional Test Automation, What, Why, How?
+# Functional Test Automation, What, Why, How?
 
 ## What is Functional Testing?
 
