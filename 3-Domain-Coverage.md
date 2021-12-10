@@ -181,10 +181,5 @@ Table 8 Boundary Value Testing Example
 |250|Green|Violation|
 |251|Green|Invalid speed|
 
-You might think that useing domain coverage techniques might lead to combinatorial explosion when you have multiple variables to take into account. Check the [SEMS All Pairs Testing guidance](all-pairs-testing) on how to deal with that.
+You might think that using domain coverage techniques might lead to combinatorial explosion when you have multiple variables to take into account. Check the [All Pairs Testing](4-All-Pairs-Testing) on how to deal with that.
 
-## References
-* [SEMS Developer Testing Policy](../policies/developer-testing)
-* [SEMS All Pairs Testing Guidance](all-pairs-testing)
-* [Rik Essenius, C# Test Automation with FitNesse and FitSharp](https://eu001-sp.shell.com/sites/AAFAA6278/_layouts/15/DocIdRedir.aspx?ID=AAFAA6278-487554150-52832).
-  
