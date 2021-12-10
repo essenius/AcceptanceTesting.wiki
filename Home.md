@@ -8,8 +8,12 @@ That is why I started this collection of repos - because I would have liked it i
 
 This wiki contains some theoretical concepts around (acceptance) testing. The wikis of all the fixture repos contain more details on how to use FitNesse with FitSharp and the various fixtures. 
 
+## Testing Theory
 [Introduction - Functional Test Automation - What, Why, How?](Introduction)
 
+[Designing Tests And Test Automation Strategies](https://github.com/essenius/AcceptanceTesting/wiki/2-Designing-Tests-And-Test-Automation-Strategies)
+
+## Putting it in Practice
 [The Fibonacci test](../../FitNesseFitSharpFibonacciDemo/wiki)
 
 [Tutorial - ATDD with FitNesse and C# Fixtures](https://github.com/essenius/FitNesseFitSharpGameManagementDemo/wiki)
