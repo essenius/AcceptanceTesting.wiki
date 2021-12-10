@@ -13,6 +13,8 @@ This wiki contains some theoretical concepts around (acceptance) testing. The wi
 
 [Designing Tests And Test Automation Strategies](https://github.com/essenius/AcceptanceTesting/wiki/2-Designing-Tests-And-Test-Automation-Strategies)
 
+[Domain Coverage](https://github.com/essenius/AcceptanceTesting/wiki/3-Domain-Coverage)
+
 ## Putting it in Practice
 [The Fibonacci test](../../FitNesseFitSharpFibonacciDemo/wiki)
 
