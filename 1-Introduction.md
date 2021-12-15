@@ -23,7 +23,7 @@ As the picture shows, there is a relationship with Unit Test Driven Development 
 
 ATDD on the other hand is executed at the **user story level**. It ensures that when you start working on a story, you get a clearer view on what exactly you need to build. You achieve consensus with the product owner about that via a set of test cases that need to pass before the story can be accepted. 
 
-It makes sense to combine the two approaches, but ATDD can also be done with a more traditional development approach. Note that ATDD doesn’t guarantee that the test cases are a complete representation of the requirements. [Domain Coverage](3-Domain-Coverage) and [Use Case Coverage](5-Use-Case-Coverage) techniques can help with that. 
+It makes sense to combine the two approaches, but ATDD can also be done with a more traditional development approach. Note that ATDD doesn’t guarantee that the test cases are a complete representation of the requirements. [Domain Coverage](3-Domain-Coverage) and [Use Case Coverage](5-Use-Case-Coverage) are useful complementary techniques to help with that. 
 
 Another advantage of ATDD is that you incrementally build up a set of test cases that you can use for regression testing: when I deliver the next story, do the results of all my previous stories still work?
 
