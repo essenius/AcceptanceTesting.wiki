@@ -19,16 +19,20 @@ So far, we have been focusing on the test side of the software development proce
 
 ![ATDD-UTDD](images/ATDD-UTDD.png)
 
-As the picture shows, there is a relationship with (Unit) Test Driven Development (TDD), but ATDD is not the same as TDD. TDD is executed at the development task level, and has very short cycles (minutes at most). You create a failing unit test, make it pass, refactor the code to adhere to the definition of done, and start the next cycle. This allows you to achieve a very high test coverage level, and you almost continuously have running code. Furthermore, it helps ensure that you won’t build code that is not needed. Because of its focus on the unit test level, the more explicit term UTDD (Unit Test Driven Development) becomes increasing popular as well.
-ATDD on the other hand is executed at the user story level. It ensures that when you start working on a story, you get a clearer view on what exactly you need to build. You achieve consensus with the product owner about that via a set of test cases that need to pass before the story can be accepted. 
+As the picture shows, there is a relationship with Unit Test Driven Development (UTDD), but there is a distinct difference. UTDD is executed at the **development task level**, and has very short cycles (minutes at most). You create a failing unit test, make it pass, refactor the code to adhere to the definition of done, and start the next cycle. This allows you to achieve a very high test coverage level, and you almost continuously have running code. Furthermore, it helps ensure that you won’t build code that is not needed. 
+
+ATDD on the other hand is executed at the **user story level**. It ensures that when you start working on a story, you get a clearer view on what exactly you need to build. You achieve consensus with the product owner about that via a set of test cases that need to pass before the story can be accepted. 
+
 It makes sense to combine the two approaches, but ATDD can also be done with a more traditional development approach. Note that ATDD doesn’t guarantee that the test cases are a complete representation of the requirements. Test coverage techniques as described in Chapter 6 can help in that aspect. 
+
 Another advantage of ATDD is that you incrementally build up a set of test cases that you can use for regression testing: when I deliver the next story, do the results of all my previous stories still work?
+
 You can do ATDD without test automation, but that would be cumbersome as you want to be able to run these tests often. So, it easily becomes prohibitively expensive to do this manually. A tool supporting ATDD will need to allow collaboration between business-oriented people (product owners, business analysts and domain experts), developers and testers. It must also be possible to specify test cases when there is nothing to be run yet.
 
 ## Test Automation Strategy
 
 <img align="right" alt="Automation By Scripting" src="images/AutomationByScripting.png"/>
-We have now established that it often makes sense to automate our tests, and to take test auto-mation one step further and implement ATDD. What should the strategy be like to get this in place?
+We have now established that it often makes sense to automate our tests, and to take test automation one step further and implement ATDD. What should the strategy be like to get this in place?
 
 Many test automation projects take the approach of simply automating the process that testers execute manually like-for-like, e.g. by using record-and-playback tools to emulate the user. For example, in Microsoft Test Manager (see MSDN) you can enter the scripts, and specify multiple sets of data to run the script on. You show the system what should be done with the first data row (you map the script to UI activities), and the system will execute the steps that you showed for next data rows. The tester only needs to verify the correct response for each data row. The adjacent figure shows the idea. The benefit of this approach is often marginal since it requires manual intervention, and the test cases are quite maintenance intensive. The user interface tends to be the most volatile part of an application: it changes a lot during the application’s lifetime. And every time that the user interface changes, the test case may need to change as well.
 
