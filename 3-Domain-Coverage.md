@@ -91,7 +91,7 @@ This leads to the equivalence classes shown in Tables 3 and 4.
 Table 3. Equivalence classes for speed
 |Invalid reverse speed|Reverse - Speeding|Reverse - not speeding|Standstill|Forward - not speeding|Forward - speeding|Invalid forward speed|
 |--|--|--|--|--|--|--|
-|<-100 km/h|<-50 km/h|0 km/h|<=50km/h|<=250 km/h|>250 km/h|
+|<= -100 km/h|<= -50 km/h|0 km/h|<= 50km/h|<= 250 km/h|> 250 km/h|
 
 Table 4. equivalence classes for traffic lights
 |Green|Yellow|Red|Anything else (invalid)|
@@ -150,16 +150,17 @@ Boundary value defects are very common. A good example of a boundary value defec
 In the speed example (assuming whole number precision), this would translate to making test cases with the following speeds:
 
 Positive cases:
-* Extremes of class B: -100 and -51
-* Extremes of class C: -50 and -1
-* Extremes of Class D: 0 and 50
-* Extremes of Class E: 51 and 250
+* Extremes of class Reverse - Speeding: -100 and -51
+* Extremes of class Reverse - Not Speeding: -50 and -1
+* Extremes of class Standstill: 0
+* Extremes of Class Not Speeding: 1 and 50
+* Extremes of Class Speeding: 51 and 250
 
 Unincorporated predecessors/successors of extremes:
-* Class B: -101
-* Class E: 251
+* Class Reverse - Speeding: -101
+* Class Speeding: 251
 
-Special case 0: 1 (since -1 and 0 are already in)
+Special case 0: n/a (-1, 0 and 1 already covered)
 
 Table 8 shows a possible set of test cases based on this analysis. Notice that now we have more than one value per equivalence class for speed, we can also increase our defect finding capability by using more traffic light state values per speed equivalence class.
 
@@ -182,4 +183,3 @@ Table 8 Boundary Value Testing Example
 |251|Green|Invalid speed|
 
 You might think that using domain coverage techniques might lead to combinatorial explosion when you have multiple variables to take into account. Check the [All Pairs Testing](4-All-Pairs-Testing) on how to deal with that.
-
