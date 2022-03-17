@@ -182,4 +182,4 @@ Table 8 Boundary Value Testing Example
 |250|Green|Violation|
 |251|Green|Invalid speed|
 
-You might think that using domain coverage techniques might lead to combinatorial explosion when you have multiple variables to take into account. Check the [All Pairs Testing](4-All-Pairs-Testing) on how to deal with that.
+You might think that using domain coverage techniques might lead to combinatorial explosion when you have multiple variables to take into account. Check the [All Pairs Testing](4-All-Pairs-Testing) page on how to deal with that.
