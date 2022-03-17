@@ -2,9 +2,12 @@
 
 When you have an increasing number of configurations to test, you will get hit by the combinatorial explosion: there are so many possible test cases that it becomes infeasible to execute them all. For example, you may need to test your web application on 8 client operating systems, 6 browser versions, 4 server operating systems and 3 web server versions. Testing all possible combinations would lead to 8 * 6 * 3 * 4 = 576 different configurations.
 
-Most defects tend to show with a specific value of a single input variable or with an interaction between a specific pair of values. A study by NIST showed that 98% of all defects in scope for their study fell into that category. Another NIST study reported numbers between 60% and 90%. 
+Most defects tend to show with a specific value of a single input variable or with an interaction between a specific pair of values. A [study by NIST](https://doi.org/10.6028%2FNIST.SP.800-142) reported (page 5): 
 
-Even though these numbers vary quite a bit, it is still likely that most defects will be caught if you can make sure to cover all pairs of input parameters. For example, in the web application example above, a defect may only show up in Windows 10, or it may only show up in Windows 7 with Internet Explorer 11. It is much less likely that a defect will show up in no other configuration than Windows 7 with Internet Explorer 11 and Apache 2.2. 
+> Interaction Rule: Most failures are induced by single factor faults or by the joint combinatorial effect (interaction) of two factors, with 
+progressively fewer failures induced by interactions between three or more factors. 
+
+This means that it is likely that most defects will be caught if you can make sure to cover all pairs of these 'factors'. For example, in the web application example on the previous page, a defect may only show up in Windows 10, or it may only show up in Windows 11 with Google Chrome. It is much less likely that a defect will show up in no other configuration than Windows 11 with Google Chrome and Apache. 
 
 Therefore, if you ensure that you have all possible pairs of parameters in your test cases at least once, you will have a high defect identification capability with substantially less test cases than would be required for all possible combinations. This is the idea behind All Pairs Testing (a.k.a. Pairwise Testing).
 
@@ -159,7 +162,7 @@ As can be seen in [Domain Coverage](3-Domain-Coverage), just satisfying input do
 
 Combining All Pairs testing with input domain coverage can significantly improve the defect finding effectiveness and efficiency. What it comes down to is that you create your test cases such that all valid equivalence classes of all input values are paired at least once in your set of test cases. Let's call this All Pairs Input Domain Coverage.
 
-With two variables, Al Pairs means covering all combinations of valid equivalence classes, so the 5 valid equivalence classes for speed and the 3 valid classes for traffic light state that we saw in the Domain COverage guidance would lead to 15 pairs that need to be covered. For the speed parameter, we also include boundary value testing, which we can easily do since there are 3 pairs for every speed class and at most 2 speed values per class. We simply alternate the values (using the pipe symbol: |).
+With two variables, Al Pairs means covering all combinations of valid equivalence classes, so the 5 valid equivalence classes for speed and the 3 valid classes for traffic light state that we saw in the Domain Coverage guidance would lead to 15 pairs that need to be covered. For the speed parameter, we also include boundary value testing, which we can easily do since there are 3 pairs for every speed class and at most 2 speed values per class. We simply alternate the values (using the pipe symbol: |).
 
 Here is the model in PICT:
 ```
