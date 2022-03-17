@@ -7,9 +7,9 @@ Most defects tend to show with a specific value of a single input variable or wi
 > Interaction Rule: Most failures are induced by single factor faults or by the joint combinatorial effect (interaction) of two factors, with 
 progressively fewer failures induced by interactions between three or more factors. 
 
-This means that it is likely that most defects will be caught if you can make sure to cover all pairs of these 'factors'. For example, in the web application example on the previous page, a defect may only show up in Windows 10, or it may only show up in Windows 11 with Google Chrome. It is much less likely that a defect will show up in no other configuration than Windows 11 with Google Chrome and Apache. 
+This means that it is likely that most defects will be caught if you can make sure to cover all pairs of these 'factors'. For example, when testing a Web application, a defect may only show up in Windows 10, or it may only show up in Windows 11 with Google Chrome. It is much less likely that a defect will show up in no other configuration than Windows 11 with Google Chrome and Apache. 
 
-Therefore, if you ensure that you have all possible pairs of parameters in your test cases at least once, you will have a high defect identification capability with substantially less test cases than would be required for all possible combinations. This is the idea behind All Pairs Testing (a.k.a. Pairwise Testing).
+Therefore, if you ensure that you have covered all possible pairs of parameters in your test cases at least once, you will have a high defect identification capability with substantially less test cases than would be required for all possible combinations. This is the idea behind All Pairs Testing (a.k.a. Pairwise Testing).
 
 ## Example
 
