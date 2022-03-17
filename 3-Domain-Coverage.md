@@ -58,9 +58,9 @@ Table 2. The states of water
 |-250|Solid|B|
 |10|Solid|C|
 |32|Freezing Point|G|
-|75|+Liquid|D|
+|75|Liquid|D|
 |150|Liquid|E|
-|212|Boiling Point|	H|
+|212|Boiling Point|H|
 |250|Gas|F|
 
 As we saw, in some cases, single numerical values can represent an equivalence class. Quite often this is the case with 0, since using 0 will expose different defects than any other value (consider e.g. division by 0).
