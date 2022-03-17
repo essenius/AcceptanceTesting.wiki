@@ -91,7 +91,7 @@ This leads to the equivalence classes shown in Tables 3 and 4.
 Table 3. Equivalence classes for speed
 |Invalid reverse speed|Reverse - Speeding|Reverse - not speeding|Standstill|Forward - not speeding|Forward - speeding|Invalid forward speed|
 |--|--|--|--|--|--|--|
-|< -100 km/h|< -50 km/h|0 km/h|<= 50km/h|<= 250 km/h|> 250 km/h|
+|< -100 km/h|>= -100 km/h|>= -50 km/h|0 km/h|<= 50km/h|<= 250 km/h|> 250 km/h|
 
 Table 4. equivalence classes for traffic lights
 |Green|Yellow|Red|Anything else (invalid)|
