@@ -187,7 +187,7 @@ Table 2 All Pairs Input Domain Coverage with Boundary Values
 |Reverse-Not Speeding|-50|Red|No violation (not passing light)|
 |Standstill|0|Yellow|No violation|
 |Reverse-Not Speeding|-1|Yellow|No violation|
-|Forward-Speeding|250|Green	Violation|
+|Forward-Speeding|250|Green|Violation|
 |Reverse-Speeding|-100|Red|Violation|
 |Forward-Speeding|51|Red|Violation|
 |Forward-Not Speeding|1|Red|Violation|
