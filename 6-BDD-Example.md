@@ -1,4 +1,4 @@
-Acceptance Test Driven Development (ATDD) is a very powerful technique to clarify requirements by converting them into test cases, and Behavior Driven Development BDD is a specific kind of ATDD which uses the Given-When-Then format (a.k.a. Gherkin) to specify test cases. It is called this way because it gives examples of desired system behaviors.
+Acceptance Test Driven Development (ATDD) is a very powerful technique to clarify requirements by converting them into test cases, and Behavior Driven Development (BDD) is a specific kind of ATDD which uses the Given-When-Then format (a.k.a. Gherkin) to specify test cases. It is called this way because it gives examples of desired system behaviors.
 
 The Gherkin format is so useful because business oriented people can relate to it much more than typical test patterns like arrange-act-assert. 
 
