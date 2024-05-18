@@ -56,7 +56,7 @@ Unfortunately, this use case is typically not supported very well in test automa
 ## FitNesse: Acceptance Testing at API Level
 The open source community has realized the lack of affordable and tester-friendly functional testing tools on API level as well. In the early 2000s, Ward Cunningham created [Fit](http://fit.c2.com/), which allowed for execution of HTML tables via fixtures, and somewhat later Robert C. Martin (“Uncle Bob”) and his son Micah built on that and created [FitNesse](http://www.fitnesse.org/), which focuses on automated acceptance testing.  While FitNesse was originally targeted at Java development, it is possible to use it with all kinds of languages including but not limited to .Net code (C#, F#, Visual Basic), C, C++, Ruby, Python, Go, and PowerShell.
 
-As can be read in the [Acceptance Tests page](http://fitnesse.org/FitNesse.UserGuide.AcceptanceTests) of the FitNesse user guide:
+As can be read in the [Acceptance Tests page](https://fitnesse.org/FitNesse/UserGuide/AcceptanceTests.html) of the FitNesse user guide:
 
 “FitNesse automated acceptance tests have several advantages over many kinds of traditional black-box, GUI-based functional tests:
 * FitNesse tests can give us feature feedback **very early** in the project. In fact, the tests ought to be written **first**, so programmers can code to the tests.
