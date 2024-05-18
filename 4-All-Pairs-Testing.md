@@ -45,7 +45,7 @@ Table 1 A Set of Tests Satisfying the All Pairs Criterion
 
 You can validate by hand that this set indeed contains all pairs. For example, test cases 1, 4, 10 and 11 cover all browsers on Windows. Cases 1, 7 and 12 cover all client OSs with Chrome. At the same time, case 1 and 7 cover all web servers with Chrome as well as all server OSs with Chrome.
 
-All Pairs Testing on its own is no guarantee for high defect finding capability, as shown in the paper ["Pairwise Testing, A best Practice That Isn't" by James Bach & Patrick Schroeder](http://www.testingeducation.org/wtst5/PairwisePNSQC2004.pdf). For the method to be effective you need to select proper test values; and that is where the art of testing comes in. All Pairs Testing can be a very useful tool, but it must be applied consciously.
+All Pairs Testing on its own is no guarantee for high defect finding capability, as shown in the paper ["Pairwise Testing, A best Practice That Isn't" by James Bach & Patrick Schroeder](https://fuuu.be/polytech/INFOF307/Documentation/Pairwise%20Testing/Pairwise%20%2528negative%2529.pdf). They state, amongst others: "Pairwise testing can only protect against pairwise interactions of the input values you happen to select for testing". In other words, if your input values don't cover all equivalence classes, you are very likely to miss defects. All Pairs Testing can be a very useful tool, but it must be applied consciously.
 
 ## All Pairs Testing Tooling
 
