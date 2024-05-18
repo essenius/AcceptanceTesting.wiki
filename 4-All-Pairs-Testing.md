@@ -16,7 +16,7 @@ Therefore, if you ensure that you have covered all possible pairs of parameters 
 We will use a small example to show the principle without requiring too large tables of test cases. Assume we have the following set of configurations we want to test:
 
 * 3 client operating systems (OS): Windows, OSX and Linux
-* 4 browsers: Firefox, Chrome, Safari and Opera
+* 4 browsers: Firefox, Chrome, Safari and Edge
 * 2 server OSes: Windows and Linux
 * 2 web servers: Apache and Lighttpd
 
@@ -32,15 +32,15 @@ Table 1 A Set of Tests Satisfying the All Pairs Criterion
 |--|--|--|--|--|
 |1|Windows|Chrome|Linux|Lighttpd|
 |2|OSX|Firefox|Windows|Apache|
-|3|Linux|Opera|Windows|Lighttpd|
+|3|Linux|Edge|Windows|Lighttpd|
 |4|Windows|Safari|Windows|Apache|
-|5|OSX|Opera|Linux|Apache|
+|5|OSX|Edge|Linux|Apache|
 |6|Linux|Firefox|Linux|Lighttpd|
 |7|OSX|Chrome|Windows|Apache|
 |8|OSX|Safari|Linux|Lighttpd|
 |9|Linux|Safari|Linux|Apache|
 |10|Windows|Firefox|Linux|Lighttpd|
-|11|Windows|Opera|Windows|Lighttpd|
+|11|Windows|Edge|Windows|Lighttpd|
 |12|Linux|Chrome|Windows|Apache|
 
 You can validate by hand that this set indeed contains all pairs. For example, test cases 1, 4, 10 and 11 cover all browsers on Windows. Cases 1, 7 and 12 cover all client OSs with Chrome. At the same time, case 1 and 7 cover all web servers with Chrome as well as all server OSs with Chrome.
@@ -118,7 +118,7 @@ C:\Apps\jenny>jenny -n3 3 5 2 3 -w3b4c -w1b2e -w1c2e | find /c "1"
 Another freely available tool is Microsoft's [Pairwise Independent Combinatorial Testing](https://github.com/microsoft/pict) tool, or PICT. With that, you need to do a bit more upfront work to create your specification as a model file. The benefit is that you get the parameter values immediately, without the need for substitution. The model file corresponding to the last Jenny example would be:
 ```
 Client OS:  Windows, OSX, Linux
-Browser:    Firefox, Chrome, Safari, Opera, Internet Explorer
+Browser:    Firefox, Chrome, Safari, Edge, Internet Explorer
 Server OS:  Windows, Linux
 Web Server: Apache, Lighttpd, IIS
  
@@ -132,12 +132,12 @@ Pict model.txt
 The result will be a tab delimited text table:
 ```
 Client OS     Browser           Server OS      Web Server
-OSX           Opera             Windows        Lighttpd
+OSX           Edge              Windows        Lighttpd
 Windows       Safari            Linux          Lighttpd
 Linux         Chrome            Windows        Lighttpd
-Windows       Opera             Windows        IIS
+Windows       Edge              Windows        IIS
 Windows       Internet Explorer Windows        IIS
-Linux         Opera             Linux          Apache
+Linux         Edge              Linux          Apache
 OSX           Safari            Windows        Apache
 OSX           Chrome            Windows        IIS
 Linux         Safari            Windows        IIS
